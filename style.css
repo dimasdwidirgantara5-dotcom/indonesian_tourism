@@ -1,0 +1,43 @@
+:root{--tinta:#0a3d46;--laguna:#1d8a8a;--koral:#e4572e;--kabut:#eef4f3;--teks:#1d2b2e;--abu:#5d6e71}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:"Nunito Sans","Segoe UI",system-ui,sans-serif;background:var(--kabut);color:var(--teks);line-height:1.65}
+h1,h2,h3,.brand{font-family:"Fraunces",Georgia,serif}
+header{position:sticky;top:0;z-index:10;background:var(--tinta);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.4rem 1.5rem;padding:.7rem 5%}
+.brand{color:#fff;font-size:1.25rem;font-weight:700;text-decoration:none}
+nav a{color:#cfe6e4;text-decoration:none;margin-left:1.3rem;padding:.2rem 0;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus-visible{color:#fff;border-color:var(--koral);outline:none}
+.hero{background:radial-gradient(circle at 82% 28%,var(--koral) 0 90px,transparent 91px),linear-gradient(180deg,var(--tinta) 55%,var(--laguna));color:#fff;padding:7rem 5% 6rem}
+.hero div{max-width:640px}
+.hero h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.1;margin-bottom:1rem}
+.hero p{font-size:1.15rem;color:#d6ecea;margin-bottom:2rem}
+.btn{display:inline-block;background:var(--koral);color:#fff;border:0;padding:.8rem 1.7rem;border-radius:6px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+.btn:hover,.btn:focus-visible{background:#c9431d}
+section{max-width:1120px;margin:auto;padding:4rem 5%}
+section>h2{font-size:2rem;color:var(--tinta);margin-bottom:.3rem}
+.lead{color:var(--abu);margin-bottom:2rem;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{background:#fff;border:1px solid #d5e3e1;border-left:5px solid var(--laguna);border-radius:4px 14px 4px 14px;padding:1.3rem}
+.card h3{font-size:1.15rem;color:var(--tinta);margin:.3rem 0}
+.ikon{font-size:2.2rem}
+.lokasi{color:var(--abu);font-size:.9rem}
+.harga{color:var(--koral);font-weight:800;margin-top:.6rem}
+.fasilitas{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem;margin:.6rem 0}
+.fasilitas li{background:var(--kabut);border-radius:99px;padding:.1rem .7rem;font-size:.82rem}
+.transaksi{background:#fff;border:1px solid #d5e3e1;border-radius:14px;padding:1.6rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.transaksi label{display:flex;flex-direction:column;font-weight:600;font-size:.92rem;gap:.25rem}
+.transaksi input,.transaksi select{font:inherit;padding:.6rem;border:1px solid #b7cbc9;border-radius:6px}
+.transaksi input:focus,.transaksi select:focus{outline:2px solid var(--laguna)}
+.full{grid-column:1/-1}
+.ringkasan{background:var(--kabut);border-radius:8px;padding:1rem;font-size:.95rem}
+.ringkasan b{color:var(--tinta)}
+.struk{margin-top:1.5rem;background:#fff;border:2px dashed var(--laguna);border-radius:10px;padding:1.4rem}
+.struk h3{color:var(--tinta)}
+.struk table{width:100%;border-collapse:collapse;margin-top:.6rem}
+.struk td{padding:.35rem 0;border-bottom:1px solid #e2ecea}
+.struk td:last-child{text-align:right}
+.error{color:#b3261e;font-weight:600;min-height:1.4em}
+.riwayat{margin-top:1.2rem;color:var(--abu);font-size:.92rem}
+footer{background:var(--tinta);color:#cfe6e4;text-align:center;padding:1.5rem 5%;font-size:.9rem}
+@media(max-width:640px){.transaksi{grid-template-columns:1fr}nav a{margin:0 .9rem 0 0}.hero{padding:4rem 5%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Indonesian Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#beranda">Indonesian Tourism</a>
+    <nav aria-label="Menu utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#budaya">Budaya</a>
+      <a href="#wisata">Wisata</a>
+      <a href="#hotel-section">Hotel</a>
+      <a href="#transaksi">Pesan</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="beranda">
+      <div>
+        <h1>Dari Sabang sampai Merauke, ada cerita di tiap pulau.</h1>
+        <p>Kenali budaya etnik, pilih tempat wisata terbaik, dan pesan perjalanan serta hotel Anda dalam satu tempat.</p>
+        <a class="btn" href="#transaksi">Pesan perjalanan</a>
+      </div>
+    </div>
+
+    <section id="budaya">
+      <h2>Budaya dan Tradisi Etnik</h2>
+      <p class="lead">Tarian, upacara, dan tradisi yang membuat Indonesia menarik bagi wisatawan.</p>
+      <div class="grid" id="daftar-budaya"></div>
+    </section>
+
+    <section id="wisata">
+      <h2>Tempat Wisata Terbaik</h2>
+      <p class="lead">Enam destinasi favorit, dengan harga paket per orang (tiket masuk dan pemandu).</p>
+      <div class="grid" id="daftar-wisata"></div>
+    </section>
+
+    <section id="hotel-section">
+      <h2>Hotel Favorit</h2>
+      <p class="lead">Lengkap dengan fasilitas, harga per malam, dan alamat.</p>
+      <div class="grid" id="daftar-hotel"></div>
+    </section>
+
+    <section id="transaksi">
+      <h2>Pesan Perjalanan Anda</h2>
+      <p class="lead">Isi data berikut. Total biaya dihitung otomatis.</p>
+      <form class="transaksi" id="form-transaksi" novalidate>
+        <label>Nama lengkap<input type="text" id="nama" autocomplete="name"></label>
+        <label>Email<input type="email" id="email" autocomplete="email"></label>
+        <label>Negara asal<input type="text" id="negara"></label>
+        <label>Tanggal kunjungan<input type="date" id="tanggal"></label>
+        <label>Destinasi<select id="destinasi"></select></label>
+        <label>Hotel<select id="hotel"></select></label>
+        <label>Jumlah orang<input type="number" id="orang" min="1" value="1"></label>
+        <label>Jumlah kamar<input type="number" id="kamar" min="1" value="1"></label>
+        <label>Jumlah malam<input type="number" id="malam" min="1" value="1"></label>
+        <label>Metode pembayaran
+          <select id="metode">
+            <option>Transfer Bank</option>
+            <option>Kartu Kredit</option>
+            <option>E-Wallet</option>
+          </select>
+        </label>
+        <div class="ringkasan full" id="ringkasan" aria-live="polite"></div>
+        <p class="error full" id="pesan-error" role="alert"></p>
+        <button class="btn full" type="submit">Bayar sekarang</button>
+      </form>
+      <div class="struk" id="struk" hidden></div>
+      <p class="riwayat" id="riwayat"></p>
+    </section>
+  </main>
+
+  <footer>© 2026 Indonesian Tourism · Tugas Studi Kasus Pemrograman Web 1, Universitas Pamulang</footer>
+  <script src="script.js"></script>
+</body>
+</html>
